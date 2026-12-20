@@ -52,7 +52,7 @@ BunPocket/
 ├─ index.html                    前端入口（含深色模式冷启动预上色内联脚本）
 ├─ vite.config.ts                Vite 配置（固定 1420 端口、HMR 1421）
 ├─ dev-usb.ps1                   Android USB 真机热重载脚本
-└─ LICENSE                       MIT
+└─ LICENSE                       MITNC-1.0
 ```
 
 ## 环境要求
@@ -241,4 +241,4 @@ CI 不构建 Android（需要签名与 NDK，且耗时），Android 产物由本
 
 ## License
 
-MIT，见 `LICENSE`。
+MITNC-1.0（MIT + NO CLAUDE License），见 `LICENSE`。
